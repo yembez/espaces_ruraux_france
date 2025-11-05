@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fiche de révision – Les espaces ruraux</title>
+
+  <!-- Police Lexend (Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-body: #E5EFE5;
+      --bg-page: #F9F8F5;
+      --band-vert: #C3D4C2;
+      --vert-titre: #3E5C4E;
+      --vert-texte: #5E7C6A;
+      --texte: #333333;
+      --texte-clair: #777777;
+      --accent: #C8A96C;
+      --border-vert: #9AB79A;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px 10px;
+      background: var(--bg-body);
+      font-family: "Lexend", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--texte);
+    }
+
+    .page {
+      width: 1280px;
+      max-width: 100%;
+      margin: 0 auto 30px auto;
+      background: var(--bg-page);
+      border-radius: 22px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 600px;
+      page-break-after: always;
+    }
+
+    .page-header {
+      background: var(--band-vert);
+      padding: 16px 40px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .page-header-icon {
+      font-size: 28px;
+    }
+
+    .page-header-title {
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--vert-titre);
+      margin: 0;
+    }
+
+    .page-header-subtitle {
+      font-size: 16px;
+      font-weight: 400;
+      color: var(--vert-texte);
+      margin: 4px 0 0 0;
+    }
+
+    .page-body {
+      padding: 26px 40px 20px 40px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .page-footer {
+      padding: 10px 40px 14px 40px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--texte-clair);
+      background: #EDF2ED;
+    }
+
+    h1 {
+      font-size: 34px;
+      color: var(--vert-titre);
+      margin: 0 0 10px 0;
+      text-align: center;
+    }
+
+    .cover-subtitle {
+      font-size: 20px;
+      color: var(--vert-texte);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 0 0 8px 0;
+    }
+
+    ul {
+      margin: 4px 0 4px 20px;
+      padding-left: 12px;
+    }
+
+    li {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 4px;
+    }
+
+    .keyword {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .note {
+      font-size: 16px;
+      color: var(--vert-texte);
+      margin-top: 4px;
+    }
+
+    .two-columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 26px;
+      margin-top: 8px;
+    }
+
+    .card {
+      border: 2px solid var(--border-vert);
+      border-radius: 18px;
+      padding: 18px 20px;
+      background: #FBFCFB;
+    }
+
+    .card-title {
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--vert-titre);
+      margin-bottom: 8px;
+    }
+
+    .schema-block {
+      border-radius: 18px;
+      padding: 18px 22px;
+      background: #EDF2ED;
+      border: 1px dashed var(--border-vert);
+    }
+
+    .schema-title {
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--vert-titre);
+      margin-bottom: 10px;
+    }
+
+    .schema-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .schema-item {
+      border-radius: 14px;
+      background: #F9FDF9;
+      padding: 10px 12px;
+      border: 1px solid #D2E0D2;
+    }
+
+    .schema-item-title {
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--vert-texte);
+    }
+
+    .tagline {
+      font-size: 16px;
+      text-align: center;
+      color: var(--vert-texte);
+      margin-top: 14px;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .page {
+        box-shadow: none;
+        border-radius: 0;
+        width: 100%;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 – Couverture -->
+  <section class="page">
+    <header class="page-header">
+      <div class="page-header-icon">🌿</div>
+      <div>
+        <p class="page-header-title">Fiche de révision – Géographie</p>
+        <p class="page-header-subtitle">Les espaces ruraux en France et en Europe</p>
+      </div>
+    </header>
+
+    <div class="page-body">
+      <h1>Les espaces ruraux<br>en France et en Europe</h1>
+      <p class="cover-subtitle">Comprendre ce qui caractérise les campagnes, leurs transformations et leurs enjeux.</p>
+
+      <p>
+        Les <span class="keyword">espaces ruraux</span> sont des territoires où la nature est très présente :
+        on y trouve des <span class="keyword">villages</span>, des <span class="keyword">champs</span>,
+        des <span class="keyword">forêts</span> et des paysages variés.
+      </p>
+
+      <p>
+        On y pratique surtout l’<span class="keyword">agriculture</span>, mais aussi le
+        <span class="keyword">tourisme</span>, l’<span class="keyword">artisanat</span> et différents
+        <span class="keyword">services</span>.
+      </p>
+
+      <p>
+        Aujourd’hui, ces espaces changent : certaines campagnes se rapprochent des villes et deviennent
+        des espaces <span class="keyword">résidentiels</span>, tandis que d’autres restent surtout
+        <span class="keyword">agricoles</span> ou <span class="keyword">naturels</span>.
+      </p>
+
+      <p class="note">
+        🧭 En France, la majorité du territoire est rural, mais une minorité de la population y vit :
+        cela crée des enjeux de services, de transports et d’emplois.
+      </p>
+    </div>
+
+    <footer class="page-footer">
+      Page 1 sur 7 • Les espaces ruraux
+    </footer>
+  </section>
+
+  <!-- PAGE 2 – Définition et caractéristiques -->
+  <section class="page">
+    <header class="page-header">
+      <div class="page-header-icon">🏡</div>
+      <div>
+        <p class="page-header-title">Définition et traits principaux</p>
+        <p class="page-header-subtitle">Ce qui fait d’un territoire un espace rural</p>
+      </div>
+    </header>
+
+    <div class="page-body">
+      <h2 style="font-size:24px; color:var(--vert-titre); margin-bottom:10px;">1. Qu’est-ce qu’un espace rural&nbsp;?</h2>
+
+      <p>
+        Un <span class="keyword">espace rural</span> est un territoire :
+      </p>
+      <ul>
+        <li>à <span class="keyword">faible densité</span> de population ;</li>
+        <li>où les <span class="keyword">activités liées à la nature</span> sont importantes ;</li>
+        <li>composé de <span class="keyword">villages</span>, de <span class="keyword">bourgs</span> et de petites villes.</li>
+      </ul>
+
+      <p>
+        On oppose souvent espace rural et <span class="keyword">espace urbain</span>, mais en réalité il existe
+        de nombreuses <span class="keyword">transitions</span> entre les deux (périurbanisation, zones mixtes).
+      </p>
+
+      <h3 style="font-size:22px; color:var(--vert-texte); margin-top:18px;">Caractéristiques principales</h3>
+      <ul>
+        <li><span class="keyword">Paysages ouverts</span> : champs, bocages, vignobles, montagnes, littoraux…</li>
+        <li><span class="keyword">Activités agricoles</span> : élevage, grandes cultures, maraîchage, viticulture.</li>
+        <li><span class="keyword">Rôle environnemental</span> : biodiversité, ressources en eau, forêts.</li>
+        <li><span class="keyword">Services moins nombreux</span> que dans les villes (transports, santé, commerces…).</li>
+      </ul>
+
+      <p class="note">
+        🔎 Les espaces ruraux sont très <span class="keyword">divers</span> : ils ne se ressemblent pas selon les régions
+        (montagnes, littoraux, plaines céréalières, campagnes proches des grandes métropoles, etc.).
+      </p>
+    </div>
+
+    <footer class="page-footer">
+      Page 2 sur 7 • Les espaces ruraux
+    </footer>
+  </section>
+
+  <!-- PAGE 3 – Activités rurales -->
+  <section class="page">
+    <header class="page-header">
+      <div class="page-header-icon">🌾</div>
+      <div>
+        <p class="page-header-title">Les activités dans les espaces ruraux</p>
+        <p class="page-header-subtitle">Agriculture, tourisme, services</p>
+      </div>
+    </header>
+
+    <div class="page-body">
+      <h2 style="font-size:24px; color:var(--vert-titre); margin-bottom:10px;">2. Les grandes activités rurales</h2>
+
+      <div class="two-columns">
+        <div class="card">
+          <p class="card-title">Agriculture et élevage</p>
+          <ul>
+            <li>Production de <span class="keyword">céréales</span>, de <span class="keyword">fruits</span>, de <span class="keyword">légumes</span>, de <span class="keyword">vin</span>, etc.</li>
+            <li><span class="keyword">Élevage</span> de bovins, ovins, porcins, volailles…</li>
+            <li>Importance des <span class="keyword">politiques agricoles</span> (aides, normes, modernisation).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="card-title">Tourisme et patrimoine</p>
+          <ul>
+            <li><span class="keyword">Tourisme vert</span> : randonnées, vélo, sports de nature.</li>
+            <li>Mise en valeur du <span class="keyword">patrimoine</span> (villages, églises, paysages remarquables).</li>
+            <li>Développement des <span class="keyword">gîtes</span>, <span class="keyword">chambres d’hôtes</span> et <span class="keyword">campings</span>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="two-columns">
+        <div class="card">
+          <p class="card-title">Services et nouvelles fonctions</p>
+          <ul>
+            <li>Commerces, écoles, services de santé, artisans.</li>
+            <li>Arrivée de <span class="keyword">télétravailleurs</span> cherchant un cadre de vie plus calme.</li>
+            <li>Création de <span class="keyword">zones d’activités</span> ou d’ateliers d’artisans.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="card-title">Rôle environnemental</p>
+          <ul>
+            <li>Protection de la <span class="keyword">biodiversité</span> (espèces, paysages).</li>
+            <li>Gestion de l’<span class="keyword">eau</span> et des <span class="keyword">forêts</span>.</li>
+            <li>Développement d’<span class="keyword">énergies renouvelables</span> (éolien, solaire, biomasse) dans certains territoires.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="note">
+        💡 Les espaces ruraux ne sont donc plus seulement agricoles : ils cumulent plusieurs <span class="keyword">fonctions</span> (production,
+        habitat, loisirs, environnement).
+      </p>
+    </div>
+
+    <footer class="page-footer">
+      Page 3 sur 7 • Les espaces ruraux
+    </footer>
+  </section>
+
+  <!-- PAGE 4 – Transformations actuelles & enjeux (double colonne, style aperçu validé) -->
+  <section class="page">
+    <header class="page-header">
+      <div class="page-header-icon">🚜</div>
+      <div>
+        <p class="page-header-title">Transformations et contrastes</p>
+        <p class="page-header-subtitle">Des campagnes en mouvement</p>
+      </div>
+    </header>
+
+    <div class="page-body">
+
+      <div class="two-columns">
+        <div class="card">
+          <p class="card-title">3. Les transformations actuelles</p>
+          <p>
+            <span class="keyword">Agriculture modernisée</span> : mécanisation, spécialisation,
+            exploitations plus grandes, moins d’agriculteurs mais plus productifs.
+          </p>
+          <p>
+            Développement du <span class="keyword">tourisme</span>, des <span class="keyword">résidences secondaires</span>
+            et de nouvelles activités de loisirs.
+          </p>
+          <p>
+            <span class="keyword">Périurbanisation</span> : des habitants des villes s’installent
+            dans les campagnes proches, pour chercher plus d’espace et de calme.
+          </p>
+          <p>
+            Cela entraîne de nouveaux <span class="keyword">lotissements</span>, des déplacements quotidiens
+            vers la ville et parfois la hausse des prix du foncier.
+          </p>
+        </div>
+
+        <div class="card">
+          <p class="card-title">4. Les enjeux des espaces ruraux</p>
+          <p>
+            Les campagnes sont marquées par des <span class="keyword">contrastes</span> :
+          </p>
+          <ul>
+            <li><span class="keyword">Territoires dynamiques</span> : proches des villes, touristiques ou attractifs, avec arrivée de nouveaux habitants et d’activités.</li>
+            <li><span class="keyword">Territoires en déclin</span> : vieillissement de la population, fermetures de commerces et de services, moins d’emplois.</li>
+          </ul>
+          <p>
+            Les politiques publiques cherchent à maintenir des <span class="keyword">services</span> (écoles,
+            santé, transports) et à soutenir les <span class="keyword">activités économiques</span>.
+          </p>
+        </div>
+      </div>
+
+      <p class="tagline">
+        🧩 Les espaces ruraux doivent s’adapter : accueillir de nouveaux habitants, rester productifs
+        et préserver l’environnement.
+      </p>
+    </div>
+
+    <footer class="page-footer">
+      Page 4 sur 7 • Les espaces ruraux
+    </footer>
+  </section>
+
+  <!-- PAGE 5 – Exemples de territoires -->
+  <section class="page">
+    <header class="page-header">
+      <div class="page-header-icon">🗺️</div>
+      <div>
+        <p class="page-header-title">Exemples de territoires ruraux</p>
+        <p class="page-header-subtitle">Des situations variées</p>
+      </div>
+    </header>
+
+    <div class="page-body">
+      <h2 style="font-size:24px; color:var(--vert-titre); margin-bottom:10px;">5. Des campagnes très différentes</h2>
+
+      <div class="two-columns">
+        <div class="card">
+          <p class="card-title">Campagnes proches des grandes villes</p>
+          <ul>
+            <li>Beaucoup de <span class="keyword">nouvelles habitations</span> (lotissements, pavillons).</li>
+            <li>Nombreux <span class="keyword">navetteurs</span> travaillant en ville.</li>
+            <li>Pression sur les <span class="keyword">terres agricoles</span> et les paysages.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="card-title">Campagnes touristiques</p>
+          <ul>
+            <li>Montagnes, littoraux, vallées réputées.</li>
+            <li>Activités liées au <span class="keyword">tourisme</span> : hébergements, activités de plein air.</li>
+            <li>Risque de <span class="keyword">saisonnalité</span> de l’emploi et hausse des prix pour les habitants.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="two-columns">
+        <div class="card">
+          <p class="card-title">Campagnes agricoles productives</p>
+          <ul>
+            <li>Grandes exploitations, <span class="keyword">monoculture</span> (céréales, betteraves, etc.).</li>
+            <li>Peu d’habitants, villages éloignés les uns des autres.</li>
+            <li>Enjeux environnementaux (utilisation d’intrants, biodiversité).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="card-title">Campagnes en difficulté</p>
+          <ul>
+            <li>Dépopulation, <span class="keyword">vieillissement</span> de la population.</li>
+            <li>Fermeture des commerces, des écoles, des services publics.</li>
+            <li>Risque de <span class="keyword">fracture territoriale</span>.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      Page 5 sur 7 • Les espaces ruraux
+    </footer>
+  </section>
+
+  <!-- PAGE 6 – Schéma synthèse -->
+  <section class="page">
+    <header class="page-header">
+      <div class="page-header-icon">💡</div>
+      <div>
+        <p class="page-header-title">Schéma de synthèse</p>
+        <p class="page-header-subtitle">Les grands types d’espaces ruraux</p>
+      </div>
+    </header>
+
+    <div class="page-body">
+      <div class="schema-block">
+        <p class="schema-title">6. Les types d’espaces ruraux</p>
+        <p style="margin-bottom:12px;">
+          On peut regrouper les espaces ruraux en trois grandes catégories (qui peuvent se chevaucher) :
+        </p>
+
+        <div class="schema-items">
+          <div class="schema-item">
+            <p class="schema-item-title">1. Espaces agricoles productifs</p>
+            <p>
+              Grandes exploitations, spécialisation des cultures, rôle fort dans la
+              <span class="keyword">production alimentaire</span>.
+            </p>
+          </div>
+
+          <div class="schema-item">
+            <p class="schema-item-title">2. Espaces ruraux résidentiels</p>
+            <p>
+              Campagnes proches des villes, lotissements, arrivée de nouveaux habitants,
+              forte <span class="keyword">dépendance aux transports</span>.
+            </p>
+          </div>
+
+          <div class="schema-item">
+            <p class="schema-item-title">3. Espaces touristiques et naturels</p>
+            <p>
+              Territoires valorisant leurs <span class="keyword">paysages</span>, leurs
+              <span class="keyword">sites naturels</span> et leur <span class="keyword">patrimoine</span>.
+            </p>
+          </div>
+        </div>
+
+        <p class="tagline">
+          🧩 Sur une même carte, un même territoire peut être à la fois agricole, résidentiel et touristique.
+        </p>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      Page 6 sur 7 • Les espaces ruraux
+    </footer>
+  </section>
+
+  <!-- PAGE 7 – Bilan / à retenir -->
+  <section class="page">
+    <header class="page-header">
+      <div class="page-header-icon">✅</div>
+      <div>
+        <p class="page-header-title">Bilan – À retenir</p>
+        <p class="page-header-subtitle">Les idées clés pour l’épreuve</p>
+      </div>
+    </header>
+
+    <div class="page-body">
+      <h2 style="font-size:24px; color:var(--vert-titre); margin-bottom:10px;">7. Les idées essentielles</h2>
+
+      <ul>
+        <li>Les <span class="keyword">espaces ruraux</span> occupent une grande partie du territoire mais accueillent une part plus faible de la population.</li>
+        <li>Ils cumulent plusieurs <span class="keyword">fonctions</span> : production agricole, habitat, tourisme, protection de l’environnement.</li>
+        <li>Les campagnes sont marquées par de forts <span class="keyword">contrastes</span> : territoires dynamiques vs territoires en difficulté.</li>
+        <li>Les <span class="keyword">transformations</span> (modernisation agricole, périurbanisation, tourisme) modifient les paysages et les modes de vie.</li>
+        <li>Les politiques publiques cherchent à maintenir les <span class="keyword">services</span>, soutenir l’<span class="keyword">emploi</span> et préserver les <span class="keyword">ressources naturelles</span>.</li>
+      </ul>
+
+      <h3 style="font-size:22px; color:var(--vert-texte); margin-top:18px;">Mots-clés à connaître</h3>
+      <p>
+        <span class="keyword">Espace rural</span> – <span class="keyword">périurbanisation</span> – 
+        <span class="keyword">agriculture productiviste</span> – <span class="keyword">tourisme vert</span> –
+        <span class="keyword">territoires en déclin</span> – <span class="keyword">territoires dynamiques</span>.
+      </p>
+
+      <p class="note">
+        🧠 Astuce révision : relire chaque page en repérant d’abord les <span class="keyword">mots en couleur</span>,
+        puis compléter avec les phrases pour reconstruire le sens.
+      </p>
+    </div>
+
+    <footer class="page-footer">
+      Page 7 sur 7 • Les espaces ruraux
+    </footer>
+  </section>
+
+</body>
+</html>
